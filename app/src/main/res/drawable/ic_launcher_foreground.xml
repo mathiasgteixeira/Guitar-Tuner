@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tuning fork / needle emblem -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z M54,28 A26,26 0 1,0 54.01,28 Z" />
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M52,32 L56,32 L56,64 L52,64 Z" />
+    <path
+        android:fillColor="#E6EDF3"
+        android:pathData="M54,68 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>
