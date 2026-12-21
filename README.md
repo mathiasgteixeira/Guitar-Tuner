@@ -155,12 +155,12 @@ guitar-tuner/
 
 ## Screenshots
 
-*Screenshots will be added here after physical device testing.*
 
-<!--
-![Main Screen](docs/screenshots/tuner-main.png)
-![In Tune](docs/screenshots/tuner-in-tune.png)
--->
+<img width="360" height="780" alt="Screenshot_20261221_000852_Guitar Tuner" src="https://github.com/user-attachments/assets/0b2e4bcf-28ca-46b5-882a-1b7daa9d7552" />
+
+
+<img width="360" height="780" alt="Screenshot_20261221_000857_Guitar Tuner" src="https://github.com/user-attachments/assets/03f5def0-e2a8-4e11-8650-64c4ee2bf42e" />
+
 
 ## License
 
